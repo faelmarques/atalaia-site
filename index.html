@@ -78,10 +78,19 @@ footer .w { display: flex; justify-content: space-between; gap: 20px; flex-wrap:
 .zap { position: fixed; right: 18px; bottom: 18px; z-index: 20; width: 60px; height: 60px; border-radius: 50%; background: #22c55e; display: grid; place-items: center;
   box-shadow: 0 10px 30px rgba(0,0,0,.45); }
 .zap svg { width: 32px; height: 32px; }
+.mon { display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; align-items: stretch; }
+.mon ul { list-style: none; padding: 0; display: grid; gap: 12px; margin-top: 6px; }
+.mon li { display: flex; gap: 12px; align-items: flex-start; font-size: 17px; }
+.mon li b { color: #fff; } .mon li span.ok { flex: none; width: 26px; height: 26px; border-radius: 8px; background: rgba(34,197,94,.18); color: #4ade80; display: grid; place-items: center; font-weight: 800; }
+.tempo { display: inline-flex; gap: 10px; align-items: baseline; margin: 26px 0 6px; padding: 14px 20px; border-radius: 16px; background: rgba(37,99,235,.14); border: 1px solid rgba(96,165,250,.35); }
+.tempo b { font-size: 38px; color: #fff; letter-spacing: -.03em; white-space: nowrap; } .tempo { width: fit-content; max-width: 100%; flex-wrap: wrap; } .tempo span { color: var(--txt2); }
+.plano.mon-card { display: flex; flex-direction: column; background: linear-gradient(160deg, #13306b, #0c1a46); border-color: #3b6fe0; }
+.plano.mon-card .btn { margin-top: auto; justify-content: center; }
+.plano.mon-card ul { margin: 18px 0 22px; gap: 8px; } .plano.mon-card li { font-size: 15px; color: #dbe6ff; }
 @media (max-width: 900px) {
   nav .links a:not(.btn) { display: none; }
   .hero .w { grid-template-columns: 1fr; } .hero { padding-top: 50px; }
-  .passos, .grade { grid-template-columns: 1fr; } .planos { grid-template-columns: 1fr 1fr; }
+  .passos, .grade, .mon { grid-template-columns: 1fr; } .planos { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 560px) { .planos { grid-template-columns: 1fr; } section { padding: 64px 0; } }
 </style>
@@ -89,7 +98,7 @@ footer .w { display: flex; justify-content: space-between; gap: 20px; flex-wrap:
 <body>
 <nav><div class="w">
   <a class="marca" href="#"><svg viewBox="-1 -1 26 26"><path d="M1.63 8.22A11.04 11.04 0 1 1 1.63 15.78 M18.65 15.84A7.68 7.68 0 1 1 18.65 8.16 M10.52 7.94A4.32 4.32 0 1 1 7.94 10.52" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="1.8" fill="#3b82f6"/></svg>Atalaia</a>
-  <div class="links"><a href="#como">Como funciona</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a>
+  <div class="links"><a href="#como">Como funciona</a><a href="#planos">Planos</a><a href="#monitoramento">Monitoramento</a><a href="#duvidas">Dúvidas</a>
     <a class="btn btn-wa wa" href="#">Falar no WhatsApp</a></div>
 </div></nav>
 
@@ -136,7 +145,37 @@ footer .w { display: flex; justify-content: space-between; gap: 20px; flex-wrap:
   <p class="nota">Instalação e equipamento (computador dedicado + nobreak) à parte, combinados na visita técnica. Câmera extra acima de 16: R$ 15/mês.</p>
 </div></section>
 
-<section id="duvidas" class="alt"><div class="w faq">
+<section id="monitoramento" class="alt"><div class="w">
+  <div class="titulo"><h2>Já tem alarme? A Atalaia vigia por você.</h2>
+    <p>Sem câmera e sem equipamento novo: a Atalaia acompanha a sua central de alarme 24 horas e reage na hora em que ela dispara.</p></div>
+  <div class="mon">
+    <div>
+      <ul>
+        <li><span class="ok">✓</span><span><b>Disparou, ela liga pra você.</b> Uma voz avisa qual setor disparou. Digitou 1, ficou registrado que você já está vendo.</span></li>
+        <li><span class="ok">✓</span><span><b>Ninguém atendeu?</b> Ela chama seus contatos de emergência, um por um, no WhatsApp e por ligação.</span></li>
+        <li><span class="ok">✓</span><span><b>Pânico, coação e incêndio</b> também ligam na hora. Inclusive o pânico silencioso, sem sirene.</span></li>
+        <li><span class="ok">✓</span><span><b>Faltou energia?</b> Você fica sabendo que a central está na bateria antes que ela apague.</span></li>
+        <li><span class="ok">✓</span><span><b>Arme e desarme pelo celular</b>, com o histórico de tudo que aconteceu.</span></li>
+      </ul>
+      <div class="tempo"><b>13 segundos</b><span>do disparo até o seu telefone tocar, no nosso teste</span></div>
+    </div>
+    <div class="plano mon-card">
+      <h3>Sentinela</h3><div class="d">monitoramento do seu alarme</div>
+      <div class="cams">sem câmera · usa a sua central</div>
+      <div class="preco"><span>R$</span> <b>59</b><span>/mês</span></div>
+      <ul>
+        <li>✓ Ligação automática em segundos</li>
+        <li>✓ Contatos de emergência</li>
+        <li>✓ Alerta de energia e bateria</li>
+        <li>✓ App para armar e desarmar</li>
+      </ul>
+      <a class="btn btn-wa wa" data-msg="Olá! Quero o monitoramento do meu alarme pela Atalaia." href="#">Quero monitorar meu alarme</a>
+    </div>
+  </div>
+  <p class="nota">Para centrais Intelbras com acesso pelo aplicativo (como a AMT 8000). Confirmamos a compatibilidade da sua central pelo WhatsApp. Quer câmeras com inteligência também? Escolha um dos planos acima.</p>
+</div></section>
+
+<section id="duvidas"><div class="w faq">
   <div class="titulo"><h2>Dúvidas comuns</h2></div>
   <details><summary>Preciso trocar minhas câmeras?</summary><p>Na maioria dos casos, não. A Atalaia funciona com os gravadores (DVR/NVR) mais comuns, como Intelbras, Dahua e Hikvision. Confirmamos na visita técnica.</p></details>
   <details><summary>E se a internet cair?</summary><p>O computador da Atalaia fica no seu imóvel e continua vigiando, acendendo a luz e tocando a sirene mesmo sem internet. Você também recebe um aviso se uma câmera ou o computador pararem de responder.</p></details>
@@ -162,7 +201,7 @@ footer .w { display: flex; justify-content: space-between; gap: 20px; flex-wrap:
   // numero do WhatsApp da Atalaia (DDI 55 + DDD + numero, so digitos)
   const WHATS = "5516994363833";
   const MSG = encodeURIComponent("Olá! Vi o site da Atalaia e quero saber mais.");
-  document.querySelectorAll(".wa").forEach(a => { a.href = `https://wa.me/${WHATS}?text=${MSG}`; a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll(".wa").forEach(a => { a.href = `https://wa.me/${WHATS}?text=${a.dataset.msg ? encodeURIComponent(a.dataset.msg) : MSG}`; a.target = "_blank"; a.rel = "noopener"; });
 </script>
 </body>
 </html>
