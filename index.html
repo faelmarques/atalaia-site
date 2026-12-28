@@ -57,9 +57,12 @@ section { padding: 84px 0; }
 .grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .item { padding: 24px; border-radius: 18px; border: 1px solid var(--linha); background: rgba(12,26,70,.35); }
 .item .e { font-size: 26px; } .item h3 { font-size: 19px; margin: 12px 0 6px; } .item p { color: var(--txt2); font-size: 15.5px; }
-.planos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.planos { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
 .plano { padding: 30px 26px; border-radius: 22px; border: 1px solid var(--linha); background: rgba(255,255,255,.03); position: relative; }
 .plano.dest { background: var(--azul); border-color: #5b8cf5; }
+.plano.sent { text-decoration: none; color: inherit; border-color: #22c55e; background: linear-gradient(160deg, rgba(34,197,94,.14), rgba(255,255,255,.03)); }
+.plano.sent .tag { background: #22c55e; color: #052e14; } .plano.sent:hover { transform: translateY(-2px); transition: .15s; }
+.plano .mais { margin-top: 14px; font-size: 13.5px; color: #4ade80; font-weight: 700; }
 .plano .tag { position: absolute; top: -13px; left: 24px; background: #fff; color: var(--navy); font-weight: 800; font-size: 12px; padding: 4px 12px; border-radius: 99px; letter-spacing: .06em; }
 .plano h3 { font-size: 30px; } .plano .d { color: var(--txt2); font-size: 15px; } .plano.dest .d { color: #dbe6ff; }
 .plano .cams { font-weight: 800; font-size: 18px; margin-top: 22px; }
@@ -93,10 +96,11 @@ footer .w { display: flex; justify-content: space-between; gap: 20px; flex-wrap:
 .plano.mon-card { display: flex; flex-direction: column; background: linear-gradient(160deg, #13306b, #0c1a46); border-color: #3b6fe0; }
 .plano.mon-card .btn { margin-top: auto; justify-content: center; }
 .plano.mon-card ul { margin: 18px 0 22px; gap: 8px; } .plano.mon-card li { font-size: 15px; color: #dbe6ff; }
+@media (max-width: 1180px) { .planos { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 900px) {
   nav .links a:not(.btn) { display: none; }
   .hero .w { grid-template-columns: 1fr; } .hero { padding-top: 50px; }
-  .passos, .grade, .mon { grid-template-columns: 1fr; } .planos { grid-template-columns: 1fr 1fr; }
+  .passos, .grade, .mon { grid-template-columns: 1fr; } .planos { grid-template-columns: 1fr 1fr; } .plano.sent { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) { .planos { grid-template-columns: 1fr; } section { padding: 64px 0; } }
 </style>
@@ -141,11 +145,9 @@ footer .w { display: flex; justify-content: space-between; gap: 20px; flex-wrap:
 </div></section>
 
 <section id="planos"><div class="w">
-  <div class="titulo"><h2>Do Vigia à Fortaleza.</h2><p>Todas as funções em todos os planos. Você escolhe o tamanho da proteção.</p></div>
-  <a class="sentinela-faixa" href="#monitoramento"><span class="e">📟</span>
-    <span><b>Já tem alarme e não quer câmera com IA?</b><small>Plano Sentinela: a Atalaia vigia a sua central 24 h e liga no disparo.</small></span>
-    <span class="p">R$ <b>59</b>/mês <i>→</i></span></a>
+  <div class="titulo"><h2>Do Sentinela à Fortaleza.</h2><p>Só o alarme monitorado, ou câmeras com inteligência. Você escolhe o tamanho da proteção.</p></div>
   <div class="planos">
+    <a class="plano sent" href="#monitoramento"><div class="tag">SÓ ALARME</div><h3>Sentinela</h3><div class="d">vigia a sua central</div><div class="cams">alarme monitorado 24 h</div><div class="preco"><span>R$</span> <b>59</b><span>/mês</span></div><div class="mais">liga no disparo · ver detalhes →</div></a>
     <div class="plano"><h3>Vigia</h3><div class="d">uma pessoa de olho</div><div class="cams">até 2 câmeras</div><div class="preco"><span>R$</span> <b>119</b><span>/mês</span></div></div>
     <div class="plano dest"><div class="tag">MAIS ESCOLHIDO</div><h3>Torre</h3><div class="d">a atalaia que vê tudo</div><div class="cams">até 4 câmeras</div><div class="preco"><span>R$</span> <b>169</b><span>/mês</span></div></div>
     <div class="plano"><h3>Muralha</h3><div class="d">o perímetro inteiro</div><div class="cams">até 8 câmeras</div><div class="preco"><span>R$</span> <b>239</b><span>/mês</span></div></div>
