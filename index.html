@@ -66,6 +66,12 @@ section { padding: 84px 0; }
 .plano .preco { margin-top: 16px; font-weight: 800; } .plano .preco b { font-size: 46px; letter-spacing: -.03em; } .plano .preco span { color: var(--txt2); font-size: 15px; }
 .plano.dest .preco span { color: #dbe6ff; }
 .nota { color: var(--txt2); font-size: 14.5px; margin-top: 22px; }
+.sentinela-faixa { display: flex; align-items: center; gap: 16px; margin-top: 18px; padding: 18px 22px; border-radius: 18px; text-decoration: none;
+  border: 1px solid #3b6fe0; background: linear-gradient(120deg, rgba(37,99,235,.18), rgba(12,26,70,.4)); transition: .15s; }
+.sentinela-faixa:hover { transform: translateY(-1px); border-color: #60a5fa; }
+.sentinela-faixa .e { font-size: 30px; } .sentinela-faixa b { color: #fff; } .sentinela-faixa small { display: block; color: var(--txt2); font-size: 15px; }
+.sentinela-faixa .p { margin-left: auto; white-space: nowrap; color: var(--txt2); } .sentinela-faixa .p b { font-size: 30px; } .sentinela-faixa i { font-style: normal; color: #60a5fa; margin-left: 6px; }
+@media (max-width: 560px) { .sentinela-faixa { flex-wrap: wrap; } .sentinela-faixa .p { margin-left: 0; } }
 .faq details { border-bottom: 1px solid var(--linha); padding: 20px 0; }
 .faq summary { cursor: pointer; font-weight: 800; font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
 .faq summary::after { content: "+"; color: var(--azul2); font-size: 24px; line-height: 1; }
@@ -142,6 +148,9 @@ footer .w { display: flex; justify-content: space-between; gap: 20px; flex-wrap:
     <div class="plano"><h3>Muralha</h3><div class="d">o perímetro inteiro</div><div class="cams">até 8 câmeras</div><div class="preco"><span>R$</span> <b>239</b><span>/mês</span></div></div>
     <div class="plano"><h3>Fortaleza</h3><div class="d">o lugar todo protegido</div><div class="cams">até 16 câmeras</div><div class="preco"><span>R$</span> <b>349</b><span>/mês</span></div></div>
   </div>
+  <a class="sentinela-faixa" href="#monitoramento"><span class="e">📟</span>
+    <span><b>Já tem alarme e não quer câmera com IA?</b><small>Plano Sentinela: a Atalaia vigia a sua central 24 h e liga no disparo.</small></span>
+    <span class="p">R$ <b>59</b>/mês <i>→</i></span></a>
   <p class="nota">Instalação e equipamento (computador dedicado + nobreak) à parte, combinados na visita técnica. Câmera extra acima de 16: R$ 15/mês.</p>
 </div></section>
 
